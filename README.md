@@ -4,7 +4,7 @@ A responsive, browser-based image and PDF utility platform with an original clea
 
 ## Live site
 After GitHub Pages is enabled:
-https://RaviVadhiya11.github.io/pixelforge-studio/
+https://pixelfirestudio.in/
 
 ## Image tools
 - Compress images with adjustable output quality
@@ -37,7 +37,7 @@ Image decoding is controlled by the user's browser. JPG, PNG, WebP and many GIF/
 - Very large batch jobs can exceed available mobile memory.
 
 ## Privacy
-Image and PDF processing is performed in the browser where supported. Selected files are not intentionally uploaded to a PixelForge-owned processing server by the tools. Optional sign-in uses Firebase Authentication, which processes account details such as email and authentication credentials. Third-party scripts, fonts, libraries and model assets are fetched from their providers. Read the Privacy Policy for details. No AdSense or analytics code is currently configured.
+Image and PDF processing is performed in the browser where supported. Selected files are not intentionally uploaded to a PixelForge-owned processing server by the tools. Optional sign-in uses Firebase Authentication, which processes account details such as email and authentication credentials. Third-party scripts, fonts, libraries and model assets are fetched from their providers. Read the Privacy Policy for details. AdSense ownership metadata and ads.txt are present; live ad placements are not enabled. See the site privacy policy for third-party services.
 
 ## Publish on GitHub Pages
 1. Open repository Settings → Pages.
@@ -46,7 +46,7 @@ Image and PDF processing is performed in the browser where supported. Selected f
 4. Save and wait for GitHub Pages to publish.
 
 ## Monetization
-No ads, subscription billing, payment gateway, or revenue tracking is configured. Monetization requires separate setup and approval (for example, an ad network), accurate legal/contact information, compliance with provider policies, and real traffic. Revenue is not guaranteed. Do not add an ads.txt file until an ad provider gives you the exact publisher details.
+No ads, subscription billing, payment gateway, or revenue tracking is configured. Monetization requires separate setup and approval (for example, an ad network), accurate legal/contact information, compliance with provider policies, and real traffic. Revenue is not guaranteed. The existing ads.txt record must match the publisher's AdSense account.
 
 ## Before public launch
 - Confirm the contact email in `privacy.html`, `terms.html` and `contact.html` is monitored.
@@ -59,3 +59,6 @@ No ads, subscription billing, payment gateway, or revenue tracking is configured
 
 ## Technology
 Static HTML, CSS and JavaScript. No build step or backend server is required for the core browser tools.
+
+## Tool documentation and AdSense review
+Each of the 70 current tools has an indexable instruction page at /tools/<tool-id>/, with a link into the unchanged processing workspace. Old paths redirect to the closest supported tool; unsupported retired tools redirect to the directory. No live ad placements were enabled. Verify public HTTPS, crawler access, actual mobile tool behavior, account setup and the exact AdSense rejection reason before requesting a review. Approval is not guaranteed. Before activating ads, configure a Google-certified CMP where required and exclude non-content screens.
