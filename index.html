@@ -264,11 +264,21 @@ main#top{padding:20px;min-width:0}.pf4-hero{display:flex;align-items:center;gap:
   <!-- MAIN STUDIO LANDING PAGE -->
   <!-- ===================================================================== -->
   <div class="pf-shell"><aside class="pf-side" aria-label="Studio sidebar"><span class="pf-side-title">Workspace</span><button type="button" class="pf-navitem" data-pf-action="home"><i data-lucide="house"></i><span>Home</span></button><button type="button" class="pf-navitem" data-pf-action="tools"><i data-lucide="layout-grid"></i><span>All Tools</span></button><button type="button" class="pf-navitem" data-pf-action="cat:Creator Studio"><i data-lucide="layers"></i><span>Creator Studio</span></button><button type="button" class="pf-navitem" data-pf-action="cat:Image Tools"><i data-lucide="image"></i><span>Image Tools</span></button><button type="button" class="pf-navitem" data-pf-action="cat:PDF Tools"><i data-lucide="file-text"></i><span>PDF Tools</span></button><button type="button" class="pf-navitem" data-pf-action="cat:File Tools"><i data-lucide="folder"></i><span>File Tools</span></button><button type="button" class="pf-navitem" data-pf-action="cat:Convert & Optimize"><i data-lucide="repeat"></i><span>Convert Tools</span></button><button type="button" class="pf-navitem" data-pf-action="cat:Developer Tools"><i data-lucide="code"></i><span>Developer Tools</span></button><button type="button" class="pf-navitem" data-pf-action="cat:Smart image tools"><i data-lucide="sparkles"></i><span>Smart Image Tools</span></button><button type="button" class="pf-navitem" data-pf-action="cat:Design & Utility"><i data-lucide="shapes"></i><span>Utility Tools</span></button><span class="pf-side-title">Your workspace</span><button type="button" class="pf-navitem" data-pf-action="favorites"><i data-lucide="heart"></i><span>Favorites</span></button><button type="button" class="pf-navitem" data-pf-action="recent"><i data-lucide="history"></i><span>Recent Tools</span></button><span class="pf-side-title">Help & information</span><a href="/guides/"><i data-lucide="book-open"></i>Guides</a><a href="/faq.html"><i data-lucide="circle-help"></i>FAQ</a><a href="/about.html"><i data-lucide="info"></i>About Us</a><a href="/contact.html"><i data-lucide="mail"></i>Contact Us</a><div class="pf-sidebar-note"><b><i data-lucide="sparkles"></i> PixelFire Studio</b>70 free professional tools for your everyday work.<a href="/tools/">Explore all tools →</a></div></aside><main id="top" class="flex-1 studio-glow"><div class="pf4-work"><div class="pf4-center"><section class="create-home" aria-labelledby="create-title">
-  <h1 id="create-title">Create</h1>
-  <div class="create-start">
-    <div><h2>Start with a photo</h2><p>Upload an image to open the editing workspace.</p>
-    <button type="button" onclick="triggerFileUpload()"><i data-lucide="plus"></i>Upload image</button></div>
-    <div class="create-poster" aria-hidden="true"><span>Studio</span><b>Aa</b></div>
+  <div class="studio-cover">
+    <div class="studio-intro"><h1 id="create-title">Photo studio</h1>
+      <p>Crop, recolor and retouch your photos in your browser.</p>
+      <button type="button" onclick="openTool('color-adjust'); triggerFileUpload()"><i data-lucide="upload"></i>Upload a photo</button>
+      <a href="#pf4Catalog">Browse tools ↗</a>
+    </div>
+    <figure class="color-study">
+      <div class="study-frame">
+        <img src="/assets/flower-study.webp" alt="Close-up of a flower, shown in its original colors and in duotone" width="640" height="427">
+        <div class="study-effect" aria-hidden="true"></div>
+        <div class="study-divider" aria-hidden="true"><span>↔</span></div>
+        <input type="range" min="0" max="100" value="50" aria-label="Original photo percentage" oninput="this.parentElement.style.setProperty('--split', this.value + '%')">
+      </div>
+      <figcaption><span>Original</span><span>Duotone</span></figcaption>
+    </figure>
   </div>
   <div class="create-heading"><h2>Photo tools</h2><a href="#pf4Catalog">Explore all tools ↗</a></div>
   <div class="create-shortcuts">
@@ -391,7 +401,7 @@ main#top{padding:20px;min-width:0}.pf4-hero{display:flex;align-items:center;gap:
         <span class="inline-flex items-center gap-1"><i data-lucide="sparkles" class="w-3.5 h-3.5 text-indigo-400"></i> Free image tools</span>
       </div>
     </div>
-  <div class="flex flex-wrap justify-center gap-4 mt-3 text-xs text-slate-500"><a href="/privacy.html">Privacy</a><a href="/terms.html">Terms</a><a href="/contact.html">Contact</a><a href="/about.html">About</a><a href="/faq.html">FAQ</a><a href="/guides/">Guides</a><a href="/tools/">All tools</a><a href="/disclaimer.html">Disclaimer</a><a href="/products.html">Other products</a></div><div style="font-size:12px;text-align:center;padding:8px 12px;overflow-wrap:anywhere">Business & support: <a href="mailto:business@pixelfirestudio.in">business@pixelfirestudio.in</a></div></footer>
+  <div class="flex flex-wrap justify-center gap-4 mt-3 text-xs text-slate-500"><a href="/privacy.html">Privacy</a><a href="/terms.html">Terms</a><a href="/contact.html">Contact</a><a href="/about.html">About</a><a href="/faq.html">FAQ</a><a href="/guides/">Guides</a><a href="/tools/">All tools</a><a href="/disclaimer.html">Disclaimer</a><a href="/products.html">Other products</a></div><div style="font-size:12px;text-align:center;padding:8px 12px;overflow-wrap:anywhere">Business & support: <a href="mailto:business@pixelfirestudio.in">business@pixelfirestudio.in</a></div><small class="photo-credit">Flower photograph by <a href="https://www.flickr.com/photos/vultilion/6056698931/">Vultilion on Flickr</a>, used under <a href="https://creativecommons.org/licenses/by/2.0/">CC BY 2.0</a>. Cropped and recolored in the preview.</small></footer>
 
   <!-- ===================================================================== -->
   <!-- DEDICATED TOOL WORKSPACE MODAL -->
