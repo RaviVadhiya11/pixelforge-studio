@@ -68,3 +68,6 @@ The homepage, browser workspace, directory and guides share the Aurora visual pa
 
 ## Studio OS (selected design 08)
 The public home, image editor, dedicated tool workspace, tool directory, guides, policy and product pages use a native-inspired light blue/gray visual system with a window-style welcome panel, six application shortcuts, and a floating navigation dock on desktop and mobile. The dock reuses existing actions. Tool processing scripts, SEO content, sitemap, ads.txt and privacy text are unchanged. The separate DocNexa admin console is deliberately excluded. Test visual layout and all tool operations on real desktop and mobile browsers after deployment.
+
+### Full-site Studio OS shell
+All 70 individual tool information pages, the tool directory, 11 guides and guide directory, and 13 public information/product/error pages use the shared Studio OS navigation shell and responsive dock. The original tool workspace routes, content and metadata are retained. Legacy redirects and the separate DocNexa admin console are unchanged. The static navigation requires no JavaScript. Live browser testing is still required.
