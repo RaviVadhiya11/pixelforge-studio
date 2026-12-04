@@ -65,3 +65,6 @@ Each of the 70 current tools has an indexable instruction page at /tools/<tool-i
 
 ## Aurora UI and search update
 The homepage, browser workspace, directory and guides share the Aurora visual palette. Existing processing code remains unchanged. Two original workflow guides and improved metadata for eight existing tool pages are included. Before requesting AdSense review, verify live HTTPS and sitemap access, test the 70 tools on desktop and mobile, confirm the publisher record and exact rejection reason, and configure consent before any live advertising. Do not put ads on empty, login, error, or download-only screens. No live ad placement is enabled by this update.
+
+## Studio OS (selected design 08)
+The public home, image editor, dedicated tool workspace, tool directory, guides, policy and product pages use a native-inspired light blue/gray visual system with a window-style welcome panel, six application shortcuts, and a floating navigation dock on desktop and mobile. The dock reuses existing actions. Tool processing scripts, SEO content, sitemap, ads.txt and privacy text are unchanged. The separate DocNexa admin console is deliberately excluded. Test visual layout and all tool operations on real desktop and mobile browsers after deployment.

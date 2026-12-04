@@ -1,3 +1,4 @@
-:root{--pr-bg:#f4f6f2;--pr-white:#fff;--pr-ink:#1b3029;--pr-muted:#4e6259;--pr-line:#d8e1da;--pr-primary:#295843;--pr-soft:#eaf3e6;--pr-shadow:0 8px 28px #29386a0b;--pr-cta:linear-gradient(115deg,#295843,#18382c)}:where(button,a,input,select,textarea):focus-visible{outline:3px solid #787cf1;outline-offset:3px}@media(prefers-reduced-motion:reduce){*,*::before,*::after{scroll-behavior:auto!important;animation-duration:.01ms!important;transition-duration:.01ms!important}}/* Aurora editorial design tokens */
-:root{--pr-bg:#f4f5fb;--pr-white:#fff;--pr-ink:#17213b;--pr-muted:#52617b;--pr-line:#dce2ef;--pr-primary:#4338a4;--pr-soft:#eeedff;--pr-shadow:0 10px 32px #28345c0d;--pr-cta:linear-gradient(115deg,#5145c6,#35258b)}
-:where(button,a,input,select,textarea):focus-visible{outline:3px solid #7867dd;outline-offset:3px}
+/* Studio OS / Design 08 — shared public-site design system */
+:root{color-scheme:light;--pr-bg:#edf1f6;--pr-white:#fff;--pr-ink:#233147;--pr-muted:#576780;--pr-line:#d8e0ec;--pr-primary:#2859bd;--pr-soft:#e6edfc;--pr-shadow:0 12px 36px #293c6310;--pr-cta:linear-gradient(145deg,#4a83ed,#285bc7);--os-surface:#f6f8fb;--os-radius:16px;--os-font: -apple-system,BlinkMacSystemFont,"Inter","Segoe UI",system-ui,sans-serif}
+:where(button,a,input,select,textarea):focus-visible{outline:3px solid #4c7bdf;outline-offset:3px}
+@media(prefers-reduced-motion:reduce){*,*::before,*::after{scroll-behavior:auto!important;animation-duration:.01ms!important;transition-duration:.01ms!important}}
