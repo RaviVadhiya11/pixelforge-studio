@@ -1,0 +1,14 @@
+name: Document Studio checks
+on:
+  pull_request:
+    paths: ['document-studio.js', 'index.html', '.github/workflows/document-studio-check.yml']
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  syntax:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - run: node --check document-studio.js
+      - run: python3 -c "import xml.etree.ElementTree as E; E.parse('sitemap.xml')"
