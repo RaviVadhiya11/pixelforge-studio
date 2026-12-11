@@ -1,0 +1,3 @@
+# PixelFire photo-first redesign
+
+Original PixelFire white/blue layout inspired by the upload-first workflow at removal.ai, without its logo, assets, or paid services. Auto processing on upload, paste, clickable samples, result/original compare, preview export and full-size export. Example images are Wikimedia Commons assets with credits in footer; the Chihuahua display is a composed example, not a live AI benchmark. Sample availability depends on Wikimedia CORS/network. Existing local AI models and manual editing are retained. No new paid account or API services. Live AI, photo sample and device tests are still required.
