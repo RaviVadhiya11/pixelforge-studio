@@ -1,0 +1,15 @@
+name: Background Studio checks
+on:
+  push:
+    branches: [main]
+    paths: ['assets/bg-studio.js','assets/bg-studio.css','index.html','sitemap.xml','.github/workflows/background-studio-check.yml']
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  syntax:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - run: node --check assets/bg-studio.js
+      - run: python3 -c "import xml.etree.ElementTree as E; E.parse('sitemap.xml')"

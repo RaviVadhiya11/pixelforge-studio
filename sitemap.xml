@@ -1,32 +1,14 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
 <url><loc>https://pixelfirestudio.in/</loc></url>
-<url><loc>https://pixelfirestudio.in/tools/</loc></url>
-<url><loc>https://pixelfirestudio.in/tools/remove-background/</loc></url>
-<url><loc>https://pixelfirestudio.in/tools/image-upscaler/</loc></url>
-<url><loc>https://pixelfirestudio.in/tools/image-compressor/</loc></url>
-<url><loc>https://pixelfirestudio.in/tools/image-resizer/</loc></url>
-<url><loc>https://pixelfirestudio.in/tools/image-converter/</loc></url>
-<url><loc>https://pixelfirestudio.in/tools/jpg-to-png/</loc></url>
-<url><loc>https://pixelfirestudio.in/tools/png-to-jpg/</loc></url>
-<url><loc>https://pixelfirestudio.in/tools/webp-to-jpg/</loc></url>
-<url><loc>https://pixelfirestudio.in/tools/webp-to-png/</loc></url>
-<url><loc>https://pixelfirestudio.in/tools/image-enhancer/</loc></url>
-<url><loc>https://pixelfirestudio.in/tools/image-cropper/</loc></url>
-<url><loc>https://pixelfirestudio.in/tools/passport-photo-maker/</loc></url>
-<url><loc>https://pixelfirestudio.in/tools/rotate-image/</loc></url>
-<url><loc>https://pixelfirestudio.in/tools/compress-image-to-20kb/</loc></url>
-<url><loc>https://pixelfirestudio.in/tools/compress-image-to-50kb/</loc></url>
-<url><loc>https://pixelfirestudio.in/tools/compress-image-to-100kb/</loc></url>
-<url><loc>https://pixelfirestudio.in/tools/compress-image-to-200kb/</loc></url>
-<url><loc>https://pixelfirestudio.in/tools/photo-background-changer/</loc></url>
-<url><loc>https://pixelfirestudio.in/tools/4k-image-upscaler/</loc></url>
-<url><loc>https://pixelfirestudio.in/tools/8k-image-upscaler/</loc></url>
+<url><loc>https://pixelfirestudio.in/about.html</loc></url>
 <url><loc>https://pixelfirestudio.in/privacy.html</loc></url>
 <url><loc>https://pixelfirestudio.in/terms.html</loc></url>
 <url><loc>https://pixelfirestudio.in/contact.html</loc></url>
-<url><loc>https://pixelfirestudio.in/about.html</loc></url>
+<url><loc>https://pixelfirestudio.in/faq.html</loc></url>
+<url><loc>https://pixelfirestudio.in/guides/</loc></url>
+<url><loc>https://pixelfirestudio.in/guides/background-removal/</loc></url>
+<url><loc>https://pixelfirestudio.in/docnexa.html</loc></url>
 <url><loc>https://pixelfirestudio.in/docnexa-privacy.html</loc></url>
 <url><loc>https://pixelfirestudio.in/docnexa-account-deletion.html</loc></url>
-<url><loc>https://pixelfirestudio.in/docnexa.html</loc></url>
 </urlset>
