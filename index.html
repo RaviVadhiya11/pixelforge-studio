@@ -12,7 +12,7 @@
   <link rel="preconnect" href="https://cdn.jsdelivr.net" crossorigin>
   <link rel="preconnect" href="https://huggingface.co" crossorigin>
   <link rel="stylesheet" href="/assets/bg-studio.css?v=5">
-  <link rel="stylesheet" href="/assets/pixelfire-site.css?v=3">
+  <link rel="stylesheet" href="/assets/pixelfire-site.css?v=4">
   <meta name="robots" content="index,follow,max-image-preview:large">
   <meta property="og:type" content="website">
   <meta property="og:title" content="Free AI Background Remover — PixelFire Studio">
@@ -28,10 +28,10 @@
 <header class="site-header">
   <nav class="nav" aria-label="Main navigation">
     <a class="brand" href="/" aria-label="PixelFire Studio home"><span class="logo" aria-hidden="true">✦</span><span class="brand-name">PixelFire<span class="brand-dot">.</span><small>Studio</small></span></a>
-    <div class="navlinks"><a href="#remove-bg">Background remover</a><a href="#how-it-works">How it works</a><a href="/bulk-background-remover/">Bulk remover</a><a href="#use-cases">Use cases</a><a href="#faq">FAQ</a></div>
-    <a class="primary small nav-cta" href="#remove-bg">Remove background <span aria-hidden="true">↗</span></a>
+    <div class="navlinks"><a href="#remove-bg">Remove background</a><a href="#how-it-works">How it works</a><a href="#use-cases">Use cases</a><a href="#faq">FAQ</a></div>
+    <a class="primary small nav-cta" href="#drop">Select image <span aria-hidden="true">↗</span></a>
   </nav>
-  <nav class="mobilelinks" aria-label="Quick navigation"><a href="#remove-bg">Remove BG</a><a href="#how-it-works">How it works</a><a href="/bulk-background-remover/">Bulk</a><a href="#faq">FAQ</a></nav>
+  <nav class="mobilelinks" aria-label="Quick navigation"><a href="#drop">Select image</a><a href="#how-it-works">How it works</a><a href="#faq">FAQ</a></nav>
 </header>
 <main>
   <section class="hero" id="remove-bg">
@@ -44,14 +44,6 @@
         <div class="hero-points"><span><b>✓</b> Free to use</span><span><b>✓</b> No watermark</span><span><b>✓</b> No account needed</span></div>
       </div>
       <div class="hero-tool">
-        <div class="demo" aria-hidden="true" aria-label="Sample image before and after background removal">
-          <div class="demo-bg" id="demoBG"></div>
-          <img id="heroPhoto" src="/assets/bg-shoe.svg" alt="Sneaker sample for an image background removal preview" width="640" height="480" fetchpriority="high">
-          <span class="demolabel before">BEFORE</span><span class="demolabel after">AFTER</span>
-          <span id="demoLine" class="demoline"><b aria-hidden="true">↔</b></span>
-          <input id="demoRange" type="range" min="0" max="100" value="50" aria-label="Compare before and after sample">
-          <span class="demo-caption">Sample preview · final results depend on the photo</span>
-        </div>
         <div class="uploadcard" id="drop">
           <div class="uploadicon" aria-hidden="true"><svg viewBox="0 0 32 32" width="34" height="34" fill="none" stroke="currentColor" stroke-width="1.8"><rect x="4" y="5" width="24" height="22" rx="4"/><circle cx="11" cy="12" r="2.5"/><path d="m5 24 8-8 6 5 4-5 4 4M16 16V7m-4 4 4-4 4 4"/></svg></div>
           <h2>Choose an image to get started</h2>
@@ -59,14 +51,9 @@
           <label class="primary uploadbutton" for="file"><span aria-hidden="true">↑</span> Select image</label>
           <input id="file" class="visuallyhidden" type="file" accept="image/jpeg,image/png,image/webp,image/*">
           <p class="formats">JPG, PNG or WebP · One image at a time · processed in your browser</p>
-          <div class="samplebox"><span>Try a sample image</span><div class="samples">
-            <button type="button" class="sample" data-sample="/assets/flower-study.webp" aria-label="Try flower sample"><img src="/assets/flower-study.webp" alt="" width="58" height="46" loading="lazy"><span>Flower</span></button>
-            <button type="button" class="sample" data-sample="https://thumb.wikimedia.org/wikipedia/commons/thumb/6/67/Camera_%28Unsplash%29.jpg/960px-Camera_%28Unsplash%29.jpg" aria-label="Try product sample"><img src="https://thumb.wikimedia.org/wikipedia/commons/thumb/6/67/Camera_%28Unsplash%29.jpg/160px-Camera_%28Unsplash%29.jpg" alt="" width="58" height="46" loading="lazy"><span>Product</span></button>
-            <button type="button" class="sample" data-sample="https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a5/Dog_%28Unsplash%29.jpg/960px-Dog_%28Unsplash%29.jpg" aria-label="Try pet sample"><img src="https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a5/Dog_%28Unsplash%29.jpg/160px-Dog_%28Unsplash%29.jpg" alt="" width="58" height="46" loading="lazy"><span>Pet</span></button>
-          </div></div>
           <p id="uploadnote" role="status" aria-live="polite">Your selected image is processed in this browser.</p>
         </div>
-        <p class="uploadlegal">By continuing, you agree to our <a href="/terms.html">Terms</a> and <a href="/privacy.html">Privacy Policy</a>.</p>
+        <p class="uploadlegal">By uploading an image, you agree to our <a href="/terms.html">Terms</a> and <a href="/privacy.html">Privacy Policy</a>.</p>
       </div>
     </div>
     <div class="trust-strip"><span>✦ Automatic background removal</span><span>▧ Transparent PNG</span><span>◉ Manual edge touch-up</span><span>⇧ High-resolution export</span></div>
