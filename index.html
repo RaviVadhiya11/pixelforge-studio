@@ -12,7 +12,7 @@
   <link rel="preconnect" href="https://cdn.jsdelivr.net" crossorigin>
   <link rel="preconnect" href="https://huggingface.co" crossorigin>
   <link rel="stylesheet" href="/assets/bg-studio.css?v=5">
-  <link rel="stylesheet" href="/assets/pixelfire-site.css?v=2">
+  <link rel="stylesheet" href="/assets/pixelfire-site.css?v=3">
   <meta name="robots" content="index,follow,max-image-preview:large">
   <meta property="og:type" content="website">
   <meta property="og:title" content="Free AI Background Remover — PixelFire Studio">
@@ -39,12 +39,12 @@
     <div class="hero-inner">
       <div class="hero-copy">
         <div class="eyebrow"><span class="status-dot"></span> FREE ONLINE PHOTO TOOL</div>
-        <h1>Free image<br>background remover</h1>
-        <p class="sub">Remove the background from a photo in your browser. Make a transparent PNG, refine the cutout, or add a new background before you download.</p>
+        <h1>Remove background</h1>
+        <p class="sub">Cut out the background from an image in a few steps. Upload a photo, review the result and save a transparent PNG or a new background.</p>
         <div class="hero-points"><span><b>✓</b> Free to use</span><span><b>✓</b> No watermark</span><span><b>✓</b> No account needed</span></div>
       </div>
       <div class="hero-tool">
-        <div class="demo" aria-label="Sample image before and after background removal">
+        <div class="demo" aria-hidden="true" aria-label="Sample image before and after background removal">
           <div class="demo-bg" id="demoBG"></div>
           <img id="heroPhoto" src="/assets/bg-shoe.svg" alt="Sneaker sample for an image background removal preview" width="640" height="480" fetchpriority="high">
           <span class="demolabel before">BEFORE</span><span class="demolabel after">AFTER</span>
@@ -54,11 +54,11 @@
         </div>
         <div class="uploadcard" id="drop">
           <div class="uploadicon" aria-hidden="true"><svg viewBox="0 0 32 32" width="34" height="34" fill="none" stroke="currentColor" stroke-width="1.8"><rect x="4" y="5" width="24" height="22" rx="4"/><circle cx="11" cy="12" r="2.5"/><path d="m5 24 8-8 6 5 4-5 4 4M16 16V7m-4 4 4-4 4 4"/></svg></div>
-          <h2>Upload an image to remove its background</h2>
-          <p>Drop an image here or choose one from your device.</p>
-          <label class="primary uploadbutton" for="file"><span aria-hidden="true">↑</span> Upload image</label>
+          <h2>Choose an image to get started</h2>
+          <p>Select a photo from your device or drag it into this area.</p>
+          <label class="primary uploadbutton" for="file"><span aria-hidden="true">↑</span> Select image</label>
           <input id="file" class="visuallyhidden" type="file" accept="image/jpeg,image/png,image/webp,image/*">
-          <p class="formats">JPG, PNG, WebP · Up to 80 MB · browser support varies</p>
+          <p class="formats">JPG, PNG or WebP · One image at a time · processed in your browser</p>
           <div class="samplebox"><span>Try a sample image</span><div class="samples">
             <button type="button" class="sample" data-sample="/assets/flower-study.webp" aria-label="Try flower sample"><img src="/assets/flower-study.webp" alt="" width="58" height="46" loading="lazy"><span>Flower</span></button>
             <button type="button" class="sample" data-sample="https://thumb.wikimedia.org/wikipedia/commons/thumb/6/67/Camera_%28Unsplash%29.jpg/960px-Camera_%28Unsplash%29.jpg" aria-label="Try product sample"><img src="https://thumb.wikimedia.org/wikipedia/commons/thumb/6/67/Camera_%28Unsplash%29.jpg/160px-Camera_%28Unsplash%29.jpg" alt="" width="58" height="46" loading="lazy"><span>Product</span></button>
