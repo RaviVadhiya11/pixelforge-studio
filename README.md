@@ -1,6 +1,6 @@
 # PixelFire Studio
 
-PixelFire Studio is a free, browser-based AI-assisted image background remover. The public website focuses on one workflow: create a cutout, review the mask, replace the backdrop if desired, and export an image.
+PixelFire Studio is a free, browser-based AI-assisted image background remover. The public website focuses on one workflow: create a cutout, review the mask, replace the backdrop if desired, and export an image. Dedicated use-case pages cover product photos, portraits, pets, cars, e-commerce and social graphics; the site also includes a related batch remover, how-to guide, FAQ and policy pages.
 
 ## Live site
 
