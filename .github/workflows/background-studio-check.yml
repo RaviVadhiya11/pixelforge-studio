@@ -2,7 +2,7 @@ name: Background Studio checks
 on:
   push:
     branches: [main]
-    paths: ['assets/bg-studio.js','assets/bg-bulk.js','assets/bg-studio.css','index.html','sitemap.xml','upload/**','photo-editor/**','bulk-background-remover/**','.github/workflows/background-studio-check.yml']
+    paths: ['assets/color-mask.js','scripts/test-color-mask.cjs','assets/bg-studio.js','assets/bg-bulk.js','assets/bg-studio.css','index.html','sitemap.xml','upload/**','photo-editor/**','bulk-background-remover/**','.github/workflows/background-studio-check.yml']
   workflow_dispatch:
 permissions:
   contents: read
@@ -10,6 +10,6 @@ jobs:
   syntax:
     runs-on: ubuntu-latest
     steps:
-      - uses: actions/checkout@v4
-      - run: node --check assets/bg-studio.js && node --check assets/bg-bulk.js
+      - uses: actions/checkout@v5
+      - run: node --check assets/bg-studio.js && node --check assets/bg-bulk.js && node --check assets/color-mask.js && node scripts/test-color-mask.cjs
       - run: python3 -c "import xml.etree.ElementTree as E; E.parse('sitemap.xml')"
