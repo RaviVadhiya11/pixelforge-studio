@@ -1,3 +1,2 @@
-# PixelFire single-tool background studio
-
-The approved light-purple homepage contains one background-removal workspace. Legacy public tool landing pages are retired with noindex and a link to the new service; app support and admin pages are retained. Models: Xenova/modnet (Apache-2.0), onnx-community/ormbg-ONNX (Apache-2.0; q8). Both are downloaded on demand using Transformers.js 3.7.2. Mask editing runs at up to 2048px and export at up to 7680px long edge; this is not native 8K inference. Browser memory limits apply. No payment or ads changes. The sneaker preview is an illustration. Real-device testing of AI, brush, export and deployment is needed.
+# PixelFire background editor
+The public editor uses deterministic corner-connected color matching, global color matching and manual brush editing, with no ML models or generation. Legacy public tool pages redirect to the editor. App support and admin pages are retained. Older source history is not the current product. External deployments, if any, need independent review.
