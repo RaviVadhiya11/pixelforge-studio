@@ -1,0 +1,65 @@
+[
+  {
+    "id": "learn-relax",
+    "name": "Learn & Relax Printable Mega Bundle",
+    "short": "Kids worksheets, adult coloring & wall art",
+    "category": "Learning & coloring",
+    "price": 799,
+    "image": "/media/learn-relax.webp",
+    "file": "Learn_and_Relax_Premium_Printable_Bundle.zip",
+    "parts": 24,
+    "tag": "48 original designs",
+    "description": "A complete collection of thoughtfully designed early learning worksheets, patterned animal and nature coloring pages, and modern printable wall art. Make learning, creative breaks and home decorating a little more enjoyable.",
+    "features": [
+      "24 kids worksheets for early elementary learners, approximately ages 5–8",
+      "4 answer key pages",
+      "16 adult coloring designs: 8 landscapes and 8 animals",
+      "8 original wall art prints and 300 DPI JPGs",
+      "A4 & US Letter PDFs and printing guide"
+    ],
+    "format": "ZIP · 9 PDFs + 8 JPGs",
+    "keywords": "kids worksheets, homeschool printable, adult coloring, printable wall art, coloring pages"
+  },
+  {
+    "id": "budget-2027",
+    "name": "2027 Budget & Personal Finance Bundle",
+    "short": "Excel budget tracker, savings & debt planner",
+    "category": "Finance & planners",
+    "price": 599,
+    "image": "/media/budget-2027.webp",
+    "file": "2027_Personal_Finance_Premium_Bundle.zip",
+    "parts": 1,
+    "tag": "2027 edition",
+    "description": "Organize your 2027 finances with an editable spreadsheet, printable budget planner and Notion-ready import files. Track income, expenses, savings goals, debt balances and recurring bills in one collection.",
+    "features": [
+      "Editable XLSX workbook with 10 worksheets and linked formulas",
+      "Google Sheets import guide",
+      "6 Notion-ready CSV files with manual formula setup instructions",
+      "15 printable pages in A4 and US Letter",
+      "Quick Start PDF and personal-use license"
+    ],
+    "format": "ZIP · Excel, CSV & PDF",
+    "keywords": "2027 budget planner, monthly budget, expense tracker, Excel budget, Notion CSV, savings goals"
+  },
+  {
+    "id": "christmas",
+    "name": "Christmas Printables Premium Bundle",
+    "short": "Holiday coloring, cards, gift tags & games",
+    "category": "Seasonal printables",
+    "price": 699,
+    "image": "/media/christmas.webp",
+    "file": "Christmas_Printables_Premium_Bundle.zip",
+    "parts": 7,
+    "tag": "44-page collection",
+    "description": "Make the holidays more creative with a collection of Christmas coloring sheets for kids and adults, printable greeting cards and gift tags, and activities for holiday gatherings.",
+    "features": [
+      "44-page complete printable bundle in each size",
+      "Kids and adult coloring collections",
+      "Printable gift tags and greeting cards",
+      "Holiday party games and answer keys",
+      "A4 and US Letter PDFs, plus individual collections"
+    ],
+    "format": "ZIP · Printable PDFs",
+    "keywords": "Christmas coloring pages, holiday activity sheets, Christmas party games, printable Christmas gift tags, greeting cards"
+  }
+]

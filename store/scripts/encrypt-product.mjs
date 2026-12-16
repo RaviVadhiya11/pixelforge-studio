@@ -1,0 +1,23 @@
+import fs from 'node:fs';
+import crypto from 'node:crypto';
+import path from 'node:path';
+const [id, source] = process.argv.slice(2);
+if (!/^[a-z0-9-]+$/.test(id||'') || !source) throw new Error('Usage: node scripts/encrypt-product.mjs product-id /private/file.zip');
+const catalog = JSON.parse(fs.readFileSync('catalog.json','utf8'));
+const product = catalog.find(p=>p.id===id); if(!product) throw new Error('Add product metadata to catalog.json first.');
+const keyName='PF_PRODUCT_KEY_'+id.replaceAll('-','_').toUpperCase();
+const key=process.env[keyName] ? Buffer.from(process.env[keyName],'base64') : crypto.randomBytes(32);
+if(key.length!==32) throw new Error('Expected a 32-byte encryption key.');
+const nonce=crypto.randomBytes(12), cipher=crypto.createCipheriv('aes-256-gcm',key,nonce);
+cipher.setAAD(Buffer.from(id));
+const payload=Buffer.concat([nonce,cipher.update(fs.readFileSync(source)),cipher.final(),cipher.getAuthTag()]);
+// ciphertext chunks only; no original product or encryption key is committed
+const dir=path.join('vault',id);fs.mkdirSync(dir,{recursive:true});
+for(const f of fs.readdirSync(dir)) if(/^\d+\.enc$/.test(f))fs.unlinkSync(path.join(dir,f));
+const chunk=262144;
+for(let i=0;i<payload.length;i+=chunk)fs.writeFileSync(path.join(dir,String(i/chunk).padStart(3,'0')+'.enc'),payload.subarray(i,i+chunk));
+product.parts=Math.ceil(payload.length/chunk);
+fs.writeFileSync('catalog.json',JSON.stringify(catalog,null,2)+'\n');
+const privatePath=path.resolve(process.env.PF_PRIVATE_ENV||'.env.local');
+fs.appendFileSync(privatePath,keyName+'='+key.toString('base64')+'\n',{mode:0o600});
+console.log('Encrypted '+id+' in '+product.parts+' parts. key saved to private environment file (not displayed).');
